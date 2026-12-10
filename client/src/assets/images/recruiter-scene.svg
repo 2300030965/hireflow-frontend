@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="55%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5145CD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="540" cy="80" r="64" fill="#8B5CF6" fill-opacity="0.12"/>
+  <circle cx="96" cy="340" r="72" fill="#06B6D4" fill-opacity="0.14"/>
+
+  <!-- Main interview dashboard card -->
+  <rect x="64" y="54" width="380" height="270" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="64" y="54" width="380" height="52" rx="20" fill="#111827"/>
+  <circle cx="96" cy="80" r="7" fill="#EF4444"/>
+  <circle cx="118" cy="80" r="7" fill="#F59E0B"/>
+  <circle cx="140" cy="80" r="7" fill="#16A34A"/>
+
+  <!-- Candidate avatar & profile lines -->
+  <circle cx="122" cy="156" r="28" fill="url(#cardGrad)"/>
+  <path d="M108 172C108 162 114 156 122 156C130 156 136 162 136 172" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="122" cy="144" r="9" fill="#FFFFFF"/>
+
+  <rect x="168" y="136" width="160" height="14" rx="7" fill="#111827"/>
+  <rect x="168" y="160" width="112" height="10" rx="5" fill="#94A3B8"/>
+
+  <!-- Skill chips -->
+  <rect x="94" y="206" width="76" height="24" rx="12" fill="#EEF2FF"/>
+  <rect x="180" y="206" width="84" height="24" rx="12" fill="#ECFEFF"/>
+  <rect x="274" y="206" width="68" height="24" rx="12" fill="#F3E8FF"/>
+
+  <!-- Progress bars -->
+  <rect x="94" y="252" width="316" height="10" rx="5" fill="#F1F5F9"/>
+  <rect x="94" y="252" width="248" height="10" rx="5" fill="url(#cardGrad)"/>
+  <rect x="94" y="276" width="316" height="10" rx="5" fill="#F1F5F9"/>
+  <rect x="94" y="276" width="194" height="10" rx="5" fill="#06B6D4"/>
+
+  <!-- Floating Interview Scheduled badge card -->
+  <rect x="348" y="188" width="228" height="164" rx="20" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+  <rect x="372" y="212" width="44" height="44" rx="12" fill="#16A34A" fill-opacity="0.14"/>
+  <path d="M385 234L391 240L404 227" stroke="#16A34A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="428" y="216" width="118" height="12" rx="6" fill="#111827"/>
+  <rect x="428" y="236" width="84" height="10" rx="5" fill="#64748B"/>
+
+  <rect x="372" y="278" width="180" height="48" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="396" cy="302" r="10" fill="#06B6D4"/>
+  <rect x="416" y="294" width="108" height="8" rx="4" fill="#5145CD"/>
+  <rect x="416" y="308" width="76" height="7" rx="3.5" fill="#94A3B8"/>
+</svg>
