@@ -1137,29 +1137,31 @@ When running or deploying HireFlow:
 ## 19. Screenshots and Demonstration
 ## 19. Screenshots
 
+## 19. Application Screenshots
+
 ### 1. Home Page
-![HireFlow Home Page](./docs/screenshots/home-page.png)
+![Home Page](./docs/Screenshot%202026-12-11%20075125.png)
 
 ### 2. Jobs Page
-![Jobs Page](./docs/screenshots/jobs-page.png)
+![Jobs Page](./docs/Screenshot%202026-12-11%20075141.png)
 
 ### 3. Applicant Dashboard
-![Applicant Dashboard](./docs/screenshots/applicant-dashboard.png)
+![Applicant Dashboard](./docs/Screenshot%202026-12-11%20075149.png)
 
 ### 4. Recruiter Dashboard
-![Recruiter Dashboard](./docs/screenshots/recruiter-dashboard.png)
+![Recruiter Dashboard](./docs/Screenshot%202026-12-11%20075157.png)
 
 ### 5. Candidate Pipeline
-![Candidate Pipeline](./docs/screenshots/candidate-pipeline.png)
+![Candidate Pipeline](./docs/Screenshot%202026-12-11%20075204.png)
 
 ### 6. Admin Dashboard
-![Admin Dashboard](./docs/screenshots/admin-dashboard.png)
+![Admin Dashboard](./docs/Screenshot%202026-12-11%20075225.png)
 
 ### 7. Login Page
-![Login Page](./docs/screenshots/login-page.png)
+![Login Page](./docs/Screenshot%202026-12-11%20075234.png)
 
 ### 8. Application Tracking
-![Application Tracking](./docs/screenshots/application-tracking.png)
+![Application Tracking](./docs/Screenshot%202026-12-11%20075244.png)
 
 ---
 
