@@ -1135,35 +1135,31 @@ When running or deploying HireFlow:
 ---
 
 ## 19. Screenshots and Demonstration
+## 19. Screenshots
 
-Screenshots can be added to the `docs/screenshots/` directory to demonstrate the main application workflows.
-
-Suggested screenshots:
-
-| Screenshot | Description |
-|---|---|
-| `home-page.png` | Public landing page and featured jobs |
-| `jobs-page.png` | Job browsing and filtering |
-| `applicant-dashboard.png` | Applicant dashboard |
-| `recruiter-dashboard.png` | Recruiter dashboard |
-| `candidate-pipeline.png` | Candidate management and hiring stages |
-| `admin-dashboard.png` | Administrator overview |
-| `login-page.png` | User login |
-| `application-tracking.png` | Applicant application tracking |
-
-Example Markdown:
-
-```markdown
+### 1. Home Page
 ![HireFlow Home Page](./docs/screenshots/home-page.png)
 
+### 2. Jobs Page
+![Jobs Page](./docs/screenshots/jobs-page.png)
+
+### 3. Applicant Dashboard
 ![Applicant Dashboard](./docs/screenshots/applicant-dashboard.png)
 
+### 4. Recruiter Dashboard
 ![Recruiter Dashboard](./docs/screenshots/recruiter-dashboard.png)
 
-![Admin Dashboard](./docs/screenshots/admin-dashboard.png)
-```
+### 5. Candidate Pipeline
+![Candidate Pipeline](./docs/screenshots/candidate-pipeline.png)
 
-Add the actual screenshot files before enabling these image references.
+### 6. Admin Dashboard
+![Admin Dashboard](./docs/screenshots/admin-dashboard.png)
+
+### 7. Login Page
+![Login Page](./docs/screenshots/login-page.png)
+
+### 8. Application Tracking
+![Application Tracking](./docs/screenshots/application-tracking.png)
 
 ---
 
